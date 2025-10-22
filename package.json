@@ -1,0 +1,17 @@
+{
+  "name": "qwiik-test",
+  "version": "1.0.0",
+  "description": "Playwright + CucumberJS sample test suite for Qwiik technical test",
+  "scripts": {
+    "start": "npm run api && npm run generate-report",
+    "test": "cucumber-js --format json:reports/report.json",
+    "generate-report": "node generate-report.js",
+    "api": "node api/gorest.spec.js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^9.0.0",
+    "playwright": "^1.38.0",
+    "@playwright/test": "^1.38.0",
+    "cucumber-html-reporter": "^5.5.0"
+  }
+}
