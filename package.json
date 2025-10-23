@@ -9,9 +9,12 @@
     "api": "node api/gorest.spec.js"
   },
   "devDependencies": {
-    "@cucumber/cucumber": "^9.0.0",
-    "playwright": "^1.38.0",
+    "@cucumber/cucumber": "^12.2.0",
     "@playwright/test": "^1.38.0",
-    "cucumber-html-reporter": "^5.5.0"
+    "cucumber-html-reporter": "^5.5.0",
+    "playwright": "^1.38.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
   }
 }

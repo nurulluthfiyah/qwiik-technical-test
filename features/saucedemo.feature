@@ -24,7 +24,7 @@ Feature: Saucedemo shopping and login flows
     When the user logs in with username "standard_user" and password "secret_sauce"
     And the user adds item "Sauce Labs Backpack" to the cart
     And the user opens the cart
-    When the user proceeds to checkout with first name "Budi", last name "Santoso" and postal code "12345"
+    When the user proceeds to checkout with first name "Nurul", last name "Luthfiyah" and postal code "12345"
     Then the order overview should show item "Sauce Labs Backpack"
     When the user completes checkout
     Then the order completion message should be displayed

@@ -1,3 +1,7 @@
+const path = require('path');
+require('dotenv').config({ path: path.resolve(__dirname, '../.env') });
+console.log("DEBUG: GOREST_TOKEN =", process.env.GOREST_TOKEN);
+
 const { request } = require('@playwright/test');
 const assert = require('assert');
 

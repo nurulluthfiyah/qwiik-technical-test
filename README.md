@@ -13,7 +13,7 @@
    ```
 4. Set your GoREST token (PowerShell):
    ```
-   $env:GOREST_TOKEN="your_token_here"
+   $env:GOREST_TOKEN="5a0d73bdf9ed6b4451315fcde8a918db6a6465c9315b122f67877bcbba817e87e"
    ```
 5. Run all tests (CucumberJS will run UI tests and the API script is separate):
    ```
